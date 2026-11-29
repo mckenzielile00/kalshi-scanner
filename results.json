@@ -1,13 +1,13 @@
 {
-  "generated_unix": 1795952427,
+  "generated_unix": 1795955625,
   "count": 1,
   "findings": [
     {
       "scanner": "complete-set",
       "kind": "LOCK",
       "key": "cs-yes:KXNEWSCOTUSCONF-29JAN20",
-      "summary": "Complete-set (YES) KXNEWSCOTUSCONF-29JAN20: sum=0.953 < $1",
-      "edge_c": 1.7,
+      "summary": "Complete-set (YES) KXNEWSCOTUSCONF-29JAN20: sum=0.950 < $1",
+      "edge_c": 2.0,
       "legs": [
         {
           "action": "BUY YES",
