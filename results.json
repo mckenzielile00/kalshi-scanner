@@ -1,28 +1,5 @@
 {
-  "generated_unix": 1795995955,
-  "count": 1,
-  "findings": [
-    {
-      "scanner": "complete-set",
-      "kind": "LOCK",
-      "key": "cs-yes:KXPRESSTATE-MS-28",
-      "summary": "Complete-set (YES) KXPRESSTATE-MS-28: sum=0.970 < $1",
-      "edge_c": 1.1,
-      "legs": [
-        {
-          "action": "BUY YES",
-          "ticker": "KXPRESSTATE-MS-28-D",
-          "price_c": 15,
-          "url": "https://kalshi.com/markets/kxpresstate"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXPRESSTATE-MS-28-R",
-          "price_c": 82,
-          "url": "https://kalshi.com/markets/kxpresstate"
-        }
-      ],
-      "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
-    }
-  ]
+  "generated_unix": 1795998652,
+  "count": 0,
+  "findings": []
 }
