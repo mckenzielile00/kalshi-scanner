@@ -1,7 +1,29 @@
 {
-  "generated_unix": 1796754756,
-  "count": 5,
+  "generated_unix": 1796758701,
+  "count": 7,
   "findings": [
+    {
+      "scanner": "complete-set",
+      "kind": "LOCK",
+      "key": "cs-yes:GOVPARTYWV-28",
+      "summary": "Complete-set (YES) GOVPARTYWV-28: sum=0.964 < $1",
+      "edge_c": 2.2,
+      "legs": [
+        {
+          "action": "BUY YES",
+          "ticker": "GOVPARTYWV-28-D",
+          "price_c": 9,
+          "url": "https://kalshi.com/markets/govpartywv"
+        },
+        {
+          "action": "BUY YES",
+          "ticker": "GOVPARTYWV-28-R",
+          "price_c": 87,
+          "url": "https://kalshi.com/markets/govpartywv"
+        }
+      ],
+      "detail": "Buy YES on all 2 outcomes; net $0.98 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
+    },
     {
       "scanner": "complete-set",
       "kind": "LOCK",
@@ -111,6 +133,34 @@
         }
       ],
       "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
+    },
+    {
+      "scanner": "complete-set",
+      "kind": "LOCK",
+      "key": "cs-yes:KXNASHVILLEMAYOR-27",
+      "summary": "Complete-set (YES) KXNASHVILLEMAYOR-27: sum=0.960 < $1",
+      "edge_c": 1.2,
+      "legs": [
+        {
+          "action": "BUY YES",
+          "ticker": "KXNASHVILLEMAYOR-27-FOCO",
+          "price_c": 73,
+          "url": "https://kalshi.com/markets/kxnashvillemayor"
+        },
+        {
+          "action": "BUY YES",
+          "ticker": "KXNASHVILLEMAYOR-27-JSTY",
+          "price_c": 12,
+          "url": "https://kalshi.com/markets/kxnashvillemayor"
+        },
+        {
+          "action": "BUY YES",
+          "ticker": "KXNASHVILLEMAYOR-27-LWIL",
+          "price_c": 11,
+          "url": "https://kalshi.com/markets/kxnashvillemayor"
+        }
+      ],
+      "detail": "Buy YES on all 3 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
     }
   ]
 }
