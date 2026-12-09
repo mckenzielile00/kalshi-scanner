@@ -1,6 +1,6 @@
 {
-  "generated_unix": 1796794703,
-  "count": 7,
+  "generated_unix": 1796800645,
+  "count": 5,
   "findings": [
     {
       "scanner": "complete-set",
@@ -71,28 +71,6 @@
     {
       "scanner": "complete-set",
       "kind": "LOCK",
-      "key": "cs-yes:SENATEAK-28",
-      "summary": "Complete-set (YES) SENATEAK-28: sum=0.950 < $1",
-      "edge_c": 1.9,
-      "legs": [
-        {
-          "action": "BUY YES",
-          "ticker": "SENATEAK-28-D",
-          "price_c": 30,
-          "url": "https://kalshi.com/markets/senateak"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "SENATEAK-28-R",
-          "price_c": 65,
-          "url": "https://kalshi.com/markets/senateak"
-        }
-      ],
-      "detail": "Buy YES on all 2 outcomes; net $0.98 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
-    },
-    {
-      "scanner": "complete-set",
-      "kind": "LOCK",
       "key": "cs-yes:KXPRESSTATE-CT-28",
       "summary": "Complete-set (YES) KXPRESSTATE-CT-28: sum=0.974 < $1",
       "edge_c": 1.7,
@@ -133,28 +111,6 @@
         }
       ],
       "detail": "Buy YES on all 2 outcomes; net $0.98 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
-    },
-    {
-      "scanner": "complete-set",
-      "kind": "LOCK",
-      "key": "cs-yes:KXHOUSERACE-FL10-28",
-      "summary": "Complete-set (YES) KXHOUSERACE-FL10-28: sum=0.981 < $1",
-      "edge_c": 1.4,
-      "legs": [
-        {
-          "action": "BUY YES",
-          "ticker": "KXHOUSERACE-FL10-28-D",
-          "price_c": 95,
-          "url": "https://kalshi.com/markets/kxhouserace"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXHOUSERACE-FL10-28-R",
-          "price_c": 3,
-          "url": "https://kalshi.com/markets/kxhouserace"
-        }
-      ],
-      "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
     }
   ]
 }
