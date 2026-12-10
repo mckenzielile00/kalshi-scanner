@@ -1,29 +1,7 @@
 {
-  "generated_unix": 1796927435,
-  "count": 10,
+  "generated_unix": 1796932821,
+  "count": 9,
   "findings": [
-    {
-      "scanner": "complete-set",
-      "kind": "LOCK",
-      "key": "cs-yes:GOVPARTYWV-28",
-      "summary": "Complete-set (YES) GOVPARTYWV-28: sum=0.964 < $1",
-      "edge_c": 2.2,
-      "legs": [
-        {
-          "action": "BUY YES",
-          "ticker": "GOVPARTYWV-28-D",
-          "price_c": 9,
-          "url": "https://kalshi.com/markets/govpartywv"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "GOVPARTYWV-28-R",
-          "price_c": 87,
-          "url": "https://kalshi.com/markets/govpartywv"
-        }
-      ],
-      "detail": "Buy YES on all 2 outcomes; net $0.98 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
-    },
     {
       "scanner": "complete-set",
       "kind": "LOCK",
