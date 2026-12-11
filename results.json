@@ -1,6 +1,6 @@
 {
-  "generated_unix": 1796991112,
-  "count": 9,
+  "generated_unix": 1796996978,
+  "count": 10,
   "findings": [
     {
       "scanner": "complete-set",
@@ -116,6 +116,28 @@
           "ticker": "KXPRESSTATE-VA-28-R",
           "price_c": 9,
           "url": "https://kalshi.com/markets/kxpresstate"
+        }
+      ],
+      "detail": "Buy YES on all 2 outcomes; net $0.98 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
+    },
+    {
+      "scanner": "complete-set",
+      "kind": "LOCK",
+      "key": "cs-yes:SENATEAK-28",
+      "summary": "Complete-set (YES) SENATEAK-28: sum=0.950 < $1",
+      "edge_c": 1.9,
+      "legs": [
+        {
+          "action": "BUY YES",
+          "ticker": "SENATEAK-28-D",
+          "price_c": 30,
+          "url": "https://kalshi.com/markets/senateak"
+        },
+        {
+          "action": "BUY YES",
+          "ticker": "SENATEAK-28-R",
+          "price_c": 65,
+          "url": "https://kalshi.com/markets/senateak"
         }
       ],
       "detail": "Buy YES on all 2 outcomes; net $0.98 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
