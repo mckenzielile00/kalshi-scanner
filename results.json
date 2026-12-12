@@ -1,6 +1,6 @@
 {
-  "generated_unix": 1797073122,
-  "count": 8,
+  "generated_unix": 1797076802,
+  "count": 9,
   "findings": [
     {
       "scanner": "complete-set",
@@ -185,6 +185,34 @@
         }
       ],
       "detail": "Buy YES on all 2 outcomes; net $0.98 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
+    },
+    {
+      "scanner": "complete-set",
+      "kind": "LOCK",
+      "key": "cs-yes:KXNASHVILLEMAYOR-27",
+      "summary": "Complete-set (YES) KXNASHVILLEMAYOR-27: sum=0.960 < $1",
+      "edge_c": 1.2,
+      "legs": [
+        {
+          "action": "BUY YES",
+          "ticker": "KXNASHVILLEMAYOR-27-FOCO",
+          "price_c": 73,
+          "url": "https://kalshi.com/markets/kxnashvillemayor"
+        },
+        {
+          "action": "BUY YES",
+          "ticker": "KXNASHVILLEMAYOR-27-JSTY",
+          "price_c": 12,
+          "url": "https://kalshi.com/markets/kxnashvillemayor"
+        },
+        {
+          "action": "BUY YES",
+          "ticker": "KXNASHVILLEMAYOR-27-LWIL",
+          "price_c": 11,
+          "url": "https://kalshi.com/markets/kxnashvillemayor"
+        }
+      ],
+      "detail": "Buy YES on all 3 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
     },
     {
       "scanner": "complete-set",
