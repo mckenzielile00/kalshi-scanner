@@ -1,6 +1,6 @@
 {
-  "generated_unix": 1797080817,
-  "count": 9,
+  "generated_unix": 1797085839,
+  "count": 10,
   "findings": [
     {
       "scanner": "complete-set",
@@ -232,6 +232,28 @@
           "ticker": "KXPRESSTATE-KY-28-R",
           "price_c": 92,
           "url": "https://kalshi.com/markets/kxpresstate"
+        }
+      ],
+      "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
+    },
+    {
+      "scanner": "complete-set",
+      "kind": "LOCK",
+      "key": "cs-yes:KXLOCALIN-27INDIANAPOLISMAYOR",
+      "summary": "Complete-set (YES) KXLOCALIN-27INDIANAPOLISMAYOR: sum=0.977 < $1",
+      "edge_c": 1.1,
+      "legs": [
+        {
+          "action": "BUY YES",
+          "ticker": "KXLOCALIN-27INDIANAPOLISMAYOR-D",
+          "price_c": 89,
+          "url": "https://kalshi.com/markets/kxlocalin"
+        },
+        {
+          "action": "BUY YES",
+          "ticker": "KXLOCALIN-27INDIANAPOLISMAYOR-R",
+          "price_c": 9,
+          "url": "https://kalshi.com/markets/kxlocalin"
         }
       ],
       "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
