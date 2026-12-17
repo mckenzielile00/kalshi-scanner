@@ -1,5 +1,5 @@
 {
-  "generated_unix": 1797508643,
+  "generated_unix": 1797510945,
   "count": 2,
   "findings": [
     {
@@ -58,8 +58,8 @@
       "scanner": "complete-set",
       "kind": "LOCK",
       "key": "cs-yes:KXHOUSERACE-LA01-28",
-      "summary": "Complete-set (YES) KXHOUSERACE-LA01-28: sum=0.979 < $1",
-      "edge_c": 1.6,
+      "summary": "Complete-set (YES) KXHOUSERACE-LA01-28: sum=0.980 < $1",
+      "edge_c": 1.5,
       "legs": [
         {
           "action": "BUY YES",
@@ -70,7 +70,7 @@
         {
           "action": "BUY YES",
           "ticker": "KXHOUSERACE-LA01-28-R",
-          "price_c": 95,
+          "price_c": 96,
           "url": "https://kalshi.com/markets/kxhouserace"
         }
       ],
