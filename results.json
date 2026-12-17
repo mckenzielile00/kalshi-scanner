@@ -1,5 +1,5 @@
 {
-  "generated_unix": 1797517496,
+  "generated_unix": 1797520088,
   "count": 3,
   "findings": [
     {
@@ -58,8 +58,8 @@
       "scanner": "complete-set",
       "kind": "LOCK",
       "key": "cs-yes:KXPRESSTATE-KY-28",
-      "summary": "Complete-set (YES) KXPRESSTATE-KY-28: sum=0.974 < $1",
-      "edge_c": 1.6,
+      "summary": "Complete-set (YES) KXPRESSTATE-KY-28: sum=0.973 < $1",
+      "edge_c": 1.7,
       "legs": [
         {
           "action": "BUY YES",
