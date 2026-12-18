@@ -1,18 +1,18 @@
 {
-  "generated_unix": 1797618098,
+  "generated_unix": 1797621180,
   "count": 4,
   "findings": [
     {
       "scanner": "complete-set",
       "kind": "LOCK",
       "key": "cs-yes:KXPRESSTATE-VA-28",
-      "summary": "Complete-set (YES) KXPRESSTATE-VA-28: sum=0.964 < $1",
-      "edge_c": 2.3,
+      "summary": "Complete-set (YES) KXPRESSTATE-VA-28: sum=0.954 < $1",
+      "edge_c": 3.3,
       "legs": [
         {
           "action": "BUY YES",
           "ticker": "KXPRESSTATE-VA-28-D",
-          "price_c": 88,
+          "price_c": 87,
           "url": "https://kalshi.com/markets/kxpresstate"
         },
         {
@@ -22,7 +22,7 @@
           "url": "https://kalshi.com/markets/kxpresstate"
         }
       ],
-      "detail": "Buy YES on all 2 outcomes; net $0.98 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
+      "detail": "Buy YES on all 2 outcomes; net $0.97 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
     },
     {
       "scanner": "complete-set",
