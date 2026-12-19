@@ -1,6 +1,6 @@
 {
-  "generated_unix": 1797645810,
-  "count": 5,
+  "generated_unix": 1797648206,
+  "count": 4,
   "findings": [
     {
       "scanner": "complete-set",
@@ -119,34 +119,6 @@
         }
       ],
       "detail": "Buy YES on all 2 outcomes; net $0.98 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
-    },
-    {
-      "scanner": "complete-set",
-      "kind": "LOCK",
-      "key": "cs-yes:KXDENVERMAYOR-27",
-      "summary": "Complete-set (YES) KXDENVERMAYOR-27: sum=0.950 < $1",
-      "edge_c": 1.5,
-      "legs": [
-        {
-          "action": "BUY YES",
-          "ticker": "KXDENVERMAYOR-27-MJOH",
-          "price_c": 63,
-          "url": "https://kalshi.com/markets/kxdenvermayor"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXDENVERMAYOR-27-LCAL",
-          "price_c": 16,
-          "url": "https://kalshi.com/markets/kxdenvermayor"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXDENVERMAYOR-27-SLEW",
-          "price_c": 16,
-          "url": "https://kalshi.com/markets/kxdenvermayor"
-        }
-      ],
-      "detail": "Buy YES on all 3 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
     }
   ]
 }
