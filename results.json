@@ -1,29 +1,7 @@
 {
-  "generated_unix": 1797989865,
-  "count": 6,
+  "generated_unix": 1798012168,
+  "count": 5,
   "findings": [
-    {
-      "scanner": "complete-set",
-      "kind": "LOCK",
-      "key": "cs-yes:KXPRESSTATE-VA-28",
-      "summary": "Complete-set (YES) KXPRESSTATE-VA-28: sum=0.954 < $1",
-      "edge_c": 3.3,
-      "legs": [
-        {
-          "action": "BUY YES",
-          "ticker": "KXPRESSTATE-VA-28-D",
-          "price_c": 87,
-          "url": "https://kalshi.com/markets/kxpresstate"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXPRESSTATE-VA-28-R",
-          "price_c": 8,
-          "url": "https://kalshi.com/markets/kxpresstate"
-        }
-      ],
-      "detail": "Buy YES on all 2 outcomes; net $0.97 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
-    },
     {
       "scanner": "complete-set",
       "kind": "LOCK",
@@ -101,28 +79,6 @@
     {
       "scanner": "complete-set",
       "kind": "LOCK",
-      "key": "cs-yes:KXANCHORAGEMAYOR-27",
-      "summary": "Complete-set (YES) KXANCHORAGEMAYOR-27: sum=0.950 < $1",
-      "edge_c": 1.9,
-      "legs": [
-        {
-          "action": "BUY YES",
-          "ticker": "KXANCHORAGEMAYOR-27-SLAF",
-          "price_c": 64,
-          "url": "https://kalshi.com/markets/kxanchoragemayor"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXANCHORAGEMAYOR-27-NVON",
-          "price_c": 31,
-          "url": "https://kalshi.com/markets/kxanchoragemayor"
-        }
-      ],
-      "detail": "Buy YES on all 2 outcomes; net $0.98 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
-    },
-    {
-      "scanner": "complete-set",
-      "kind": "LOCK",
       "key": "cs-yes:KXPRESSTATE-KY-28",
       "summary": "Complete-set (YES) KXPRESSTATE-KY-28: sum=0.973 < $1",
       "edge_c": 1.7,
@@ -163,6 +119,34 @@
         }
       ],
       "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
+    },
+    {
+      "scanner": "complete-set",
+      "kind": "LOCK",
+      "key": "cs-yes:KXCOLUMBUSMAYOR-27",
+      "summary": "Complete-set (YES) KXCOLUMBUSMAYOR-27: sum=0.950 < $1",
+      "edge_c": 1.1,
+      "legs": [
+        {
+          "action": "BUY YES",
+          "ticker": "KXCOLUMBUSMAYOR-27-AGIN",
+          "price_c": 56,
+          "url": "https://kalshi.com/markets/kxcolumbusmayor"
+        },
+        {
+          "action": "BUY YES",
+          "ticker": "KXCOLUMBUSMAYOR-27-SHAR",
+          "price_c": 24,
+          "url": "https://kalshi.com/markets/kxcolumbusmayor"
+        },
+        {
+          "action": "BUY YES",
+          "ticker": "KXCOLUMBUSMAYOR-27-MABD",
+          "price_c": 15,
+          "url": "https://kalshi.com/markets/kxcolumbusmayor"
+        }
+      ],
+      "detail": "Buy YES on all 3 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
     }
   ]
 }
