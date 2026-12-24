@@ -1,13 +1,13 @@
 {
-  "generated_unix": 1798073568,
+  "generated_unix": 1798095095,
   "count": 5,
   "findings": [
     {
       "scanner": "complete-set",
       "kind": "LOCK",
       "key": "cs-yes:KXHOUSERACE-FL10-28",
-      "summary": "Complete-set (YES) KXHOUSERACE-FL10-28: sum=0.973 < $1",
-      "edge_c": 2.1,
+      "summary": "Complete-set (YES) KXHOUSERACE-FL10-28: sum=0.971 < $1",
+      "edge_c": 2.3,
       "legs": [
         {
           "action": "BUY YES",
