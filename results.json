@@ -1,6 +1,6 @@
 {
-  "generated_unix": 1798314740,
-  "count": 5,
+  "generated_unix": 1798326558,
+  "count": 6,
   "findings": [
     {
       "scanner": "complete-set",
@@ -97,6 +97,40 @@
         }
       ],
       "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
+    },
+    {
+      "scanner": "complete-set",
+      "kind": "LOCK",
+      "key": "cs-yes:KXMEXICOPRESPARTY-30JUN02",
+      "summary": "Complete-set (YES) KXMEXICOPRESPARTY-30JUN02: sum=0.950 < $1",
+      "edge_c": 1.2,
+      "legs": [
+        {
+          "action": "BUY YES",
+          "ticker": "KXMEXICOPRESPARTY-30JUN02-MORENA",
+          "price_c": 59,
+          "url": "https://kalshi.com/markets/kxmexicopresparty"
+        },
+        {
+          "action": "BUY YES",
+          "ticker": "KXMEXICOPRESPARTY-30JUN02-PAN",
+          "price_c": 20,
+          "url": "https://kalshi.com/markets/kxmexicopresparty"
+        },
+        {
+          "action": "BUY YES",
+          "ticker": "KXMEXICOPRESPARTY-30JUN02-PRI",
+          "price_c": 3,
+          "url": "https://kalshi.com/markets/kxmexicopresparty"
+        },
+        {
+          "action": "BUY YES",
+          "ticker": "KXMEXICOPRESPARTY-30JUN02-MC",
+          "price_c": 13,
+          "url": "https://kalshi.com/markets/kxmexicopresparty"
+        }
+      ],
+      "detail": "Buy YES on all 4 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
     },
     {
       "scanner": "complete-set",
