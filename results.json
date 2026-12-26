@@ -1,7 +1,29 @@
 {
-  "generated_unix": 1798254608,
-  "count": 6,
+  "generated_unix": 1798278533,
+  "count": 9,
   "findings": [
+    {
+      "scanner": "complete-set",
+      "kind": "LOCK",
+      "key": "cs-yes:KXSTATELEGSD-28NOV07SDH26A",
+      "summary": "Complete-set (YES) KXSTATELEGSD-28NOV07SDH26A: sum=0.950 < $1",
+      "edge_c": 2.8,
+      "legs": [
+        {
+          "action": "BUY YES",
+          "ticker": "KXSTATELEGSD-28NOV07SDH26A-D",
+          "price_c": 78,
+          "url": "https://kalshi.com/markets/kxstatelegsd"
+        },
+        {
+          "action": "BUY YES",
+          "ticker": "KXSTATELEGSD-28NOV07SDH26A-R",
+          "price_c": 17,
+          "url": "https://kalshi.com/markets/kxstatelegsd"
+        }
+      ],
+      "detail": "Buy YES on all 2 outcomes; net $0.97 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
+    },
     {
       "scanner": "complete-set",
       "kind": "LOCK",
@@ -145,6 +167,28 @@
     {
       "scanner": "complete-set",
       "kind": "LOCK",
+      "key": "cs-yes:KXSTATELEGAK-28NOV07AKH019",
+      "summary": "Complete-set (YES) KXSTATELEGAK-28NOV07AKH019: sum=0.980 < $1",
+      "edge_c": 1.2,
+      "legs": [
+        {
+          "action": "BUY YES",
+          "ticker": "KXSTATELEGAK-28NOV07AKH019-D",
+          "price_c": 93,
+          "url": "https://kalshi.com/markets/kxstatelegak"
+        },
+        {
+          "action": "BUY YES",
+          "ticker": "KXSTATELEGAK-28NOV07AKH019-R",
+          "price_c": 5,
+          "url": "https://kalshi.com/markets/kxstatelegak"
+        }
+      ],
+      "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
+    },
+    {
+      "scanner": "complete-set",
+      "kind": "LOCK",
       "key": "cs-yes:KXPRESSTATE-KY-28",
       "summary": "Complete-set (YES) KXPRESSTATE-KY-28: sum=0.978 < $1",
       "edge_c": 1.2,
@@ -160,6 +204,28 @@
           "ticker": "KXPRESSTATE-KY-28-R",
           "price_c": 92,
           "url": "https://kalshi.com/markets/kxpresstate"
+        }
+      ],
+      "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
+    },
+    {
+      "scanner": "complete-set",
+      "kind": "LOCK",
+      "key": "cs-yes:KXSTATELEGAK-28NOV07AKS00J",
+      "summary": "Complete-set (YES) KXSTATELEGAK-28NOV07AKS00J: sum=0.980 < $1",
+      "edge_c": 1.1,
+      "legs": [
+        {
+          "action": "BUY YES",
+          "ticker": "KXSTATELEGAK-28NOV07AKS00J-D",
+          "price_c": 92,
+          "url": "https://kalshi.com/markets/kxstatelegak"
+        },
+        {
+          "action": "BUY YES",
+          "ticker": "KXSTATELEGAK-28NOV07AKS00J-R",
+          "price_c": 6,
+          "url": "https://kalshi.com/markets/kxstatelegak"
         }
       ],
       "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
