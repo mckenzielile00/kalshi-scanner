@@ -1,59 +1,7 @@
 {
-  "generated_unix": 1798338677,
-  "count": 6,
+  "generated_unix": 1798363158,
+  "count": 4,
   "findings": [
-    {
-      "scanner": "complete-set",
-      "kind": "LOCK",
-      "key": "cs-yes:KXJAPANHOUSE-30FEB07",
-      "summary": "Complete-set (YES) KXJAPANHOUSE-30FEB07: sum=0.950 < $1",
-      "edge_c": 1.9,
-      "legs": [
-        {
-          "action": "BUY YES",
-          "ticker": "KXJAPANHOUSE-30FEB07-LDP",
-          "price_c": 70,
-          "url": "https://kalshi.com/markets/kxjapanhouse"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXJAPANHOUSE-30FEB07-CDP",
-          "price_c": 4,
-          "url": "https://kalshi.com/markets/kxjapanhouse"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXJAPANHOUSE-30FEB07-DRP",
-          "price_c": 4,
-          "url": "https://kalshi.com/markets/kxjapanhouse"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXJAPANHOUSE-30FEB07-JIP",
-          "price_c": 4,
-          "url": "https://kalshi.com/markets/kxjapanhouse"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXJAPANHOUSE-30FEB07-DPP",
-          "price_c": 6,
-          "url": "https://kalshi.com/markets/kxjapanhouse"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXJAPANHOUSE-30FEB07-SANS",
-          "price_c": 4,
-          "url": "https://kalshi.com/markets/kxjapanhouse"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXJAPANHOUSE-30FEB07-TMIR",
-          "price_c": 3,
-          "url": "https://kalshi.com/markets/kxjapanhouse"
-        }
-      ],
-      "detail": "Buy YES on all 7 outcomes; net $0.98 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
-    },
     {
       "scanner": "complete-set",
       "kind": "LOCK",
@@ -97,40 +45,6 @@
         }
       ],
       "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
-    },
-    {
-      "scanner": "complete-set",
-      "kind": "LOCK",
-      "key": "cs-yes:KXMEXICOPRESPARTY-30JUN02",
-      "summary": "Complete-set (YES) KXMEXICOPRESPARTY-30JUN02: sum=0.950 < $1",
-      "edge_c": 1.2,
-      "legs": [
-        {
-          "action": "BUY YES",
-          "ticker": "KXMEXICOPRESPARTY-30JUN02-MORENA",
-          "price_c": 59,
-          "url": "https://kalshi.com/markets/kxmexicopresparty"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXMEXICOPRESPARTY-30JUN02-PAN",
-          "price_c": 20,
-          "url": "https://kalshi.com/markets/kxmexicopresparty"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXMEXICOPRESPARTY-30JUN02-PRI",
-          "price_c": 3,
-          "url": "https://kalshi.com/markets/kxmexicopresparty"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXMEXICOPRESPARTY-30JUN02-MC",
-          "price_c": 13,
-          "url": "https://kalshi.com/markets/kxmexicopresparty"
-        }
-      ],
-      "detail": "Buy YES on all 4 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
     },
     {
       "scanner": "complete-set",
