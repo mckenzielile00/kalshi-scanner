@@ -1,5 +1,5 @@
 {
-  "generated_unix": 1798388506,
+  "generated_unix": 1798404549,
   "count": 7,
   "findings": [
     {
@@ -42,6 +42,28 @@
           "ticker": "KXHOUSERACE-FL10-28-R",
           "price_c": 4,
           "url": "https://kalshi.com/markets/kxhouserace"
+        }
+      ],
+      "detail": "Buy YES on all 2 outcomes; net $0.98 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
+    },
+    {
+      "scanner": "complete-set",
+      "kind": "LOCK",
+      "key": "cs-yes:KXPRESSTATE-VT-28",
+      "summary": "Complete-set (YES) KXPRESSTATE-VT-28: sum=0.979 < $1",
+      "edge_c": 1.5,
+      "legs": [
+        {
+          "action": "BUY YES",
+          "ticker": "KXPRESSTATE-VT-28-D",
+          "price_c": 95,
+          "url": "https://kalshi.com/markets/kxpresstate"
+        },
+        {
+          "action": "BUY YES",
+          "ticker": "KXPRESSTATE-VT-28-R",
+          "price_c": 3,
+          "url": "https://kalshi.com/markets/kxpresstate"
         }
       ],
       "detail": "Buy YES on all 2 outcomes; net $0.98 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
@@ -130,28 +152,6 @@
           "ticker": "KXSTATELEGAK-28NOV07AKS00J-R",
           "price_c": 6,
           "url": "https://kalshi.com/markets/kxstatelegak"
-        }
-      ],
-      "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
-    },
-    {
-      "scanner": "complete-set",
-      "kind": "LOCK",
-      "key": "cs-yes:KXPRESSTATE-VT-28",
-      "summary": "Complete-set (YES) KXPRESSTATE-VT-28: sum=0.983 < $1",
-      "edge_c": 1.1,
-      "legs": [
-        {
-          "action": "BUY YES",
-          "ticker": "KXPRESSTATE-VT-28-D",
-          "price_c": 95,
-          "url": "https://kalshi.com/markets/kxpresstate"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXPRESSTATE-VT-28-R",
-          "price_c": 4,
-          "url": "https://kalshi.com/markets/kxpresstate"
         }
       ],
       "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
