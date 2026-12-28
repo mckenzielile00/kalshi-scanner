@@ -1,5 +1,5 @@
 {
-  "generated_unix": 1798441092,
+  "generated_unix": 1798479007,
   "count": 5,
   "findings": [
     {
@@ -71,6 +71,28 @@
     {
       "scanner": "complete-set",
       "kind": "LOCK",
+      "key": "cs-yes:KXPRESSTATE-MN-28",
+      "summary": "Complete-set (YES) KXPRESSTATE-MN-28: sum=0.970 < $1",
+      "edge_c": 1.3,
+      "legs": [
+        {
+          "action": "BUY YES",
+          "ticker": "KXPRESSTATE-MN-28-D",
+          "price_c": 84,
+          "url": "https://kalshi.com/markets/kxpresstate"
+        },
+        {
+          "action": "BUY YES",
+          "ticker": "KXPRESSTATE-MN-28-R",
+          "price_c": 13,
+          "url": "https://kalshi.com/markets/kxpresstate"
+        }
+      ],
+      "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
+    },
+    {
+      "scanner": "complete-set",
+      "kind": "LOCK",
       "key": "cs-yes:KXSTATELEGAK-28NOV07AKH019",
       "summary": "Complete-set (YES) KXSTATELEGAK-28NOV07AKH019: sum=0.980 < $1",
       "edge_c": 1.2,
@@ -85,28 +107,6 @@
           "action": "BUY YES",
           "ticker": "KXSTATELEGAK-28NOV07AKH019-R",
           "price_c": 5,
-          "url": "https://kalshi.com/markets/kxstatelegak"
-        }
-      ],
-      "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
-    },
-    {
-      "scanner": "complete-set",
-      "kind": "LOCK",
-      "key": "cs-yes:KXSTATELEGAK-28NOV07AKS00J",
-      "summary": "Complete-set (YES) KXSTATELEGAK-28NOV07AKS00J: sum=0.980 < $1",
-      "edge_c": 1.1,
-      "legs": [
-        {
-          "action": "BUY YES",
-          "ticker": "KXSTATELEGAK-28NOV07AKS00J-D",
-          "price_c": 92,
-          "url": "https://kalshi.com/markets/kxstatelegak"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXSTATELEGAK-28NOV07AKS00J-R",
-          "price_c": 6,
           "url": "https://kalshi.com/markets/kxstatelegak"
         }
       ],
