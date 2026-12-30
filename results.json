@@ -1,5 +1,5 @@
 {
-  "generated_unix": 1798624764,
+  "generated_unix": 1798651761,
   "count": 3,
   "findings": [
     {
@@ -33,24 +33,24 @@
     {
       "scanner": "complete-set",
       "kind": "LOCK",
-      "key": "cs-yes:KXHOUSERACE-KS04-28",
-      "summary": "Complete-set (YES) KXHOUSERACE-KS04-28: sum=0.977 < $1",
-      "edge_c": 1.5,
+      "key": "cs-yes:GOVPARTYVT-28",
+      "summary": "Complete-set (YES) GOVPARTYVT-28: sum=0.950 < $1",
+      "edge_c": 1.8,
       "legs": [
         {
           "action": "BUY YES",
-          "ticker": "KXHOUSERACE-KS04-28-D",
-          "price_c": 5,
-          "url": "https://kalshi.com/markets/kxhouserace"
+          "ticker": "GOVPARTYVT-28-D",
+          "price_c": 61,
+          "url": "https://kalshi.com/markets/govpartyvt"
         },
         {
           "action": "BUY YES",
-          "ticker": "KXHOUSERACE-KS04-28-R",
-          "price_c": 92,
-          "url": "https://kalshi.com/markets/kxhouserace"
+          "ticker": "GOVPARTYVT-28-R",
+          "price_c": 34,
+          "url": "https://kalshi.com/markets/govpartyvt"
         }
       ],
-      "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
+      "detail": "Buy YES on all 2 outcomes; net $0.98 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
     },
     {
       "scanner": "complete-set",
