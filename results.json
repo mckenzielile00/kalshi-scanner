@@ -1,5 +1,5 @@
 {
-  "generated_unix": 1798599084,
+  "generated_unix": 1798624764,
   "count": 3,
   "findings": [
     {
@@ -33,6 +33,28 @@
     {
       "scanner": "complete-set",
       "kind": "LOCK",
+      "key": "cs-yes:KXHOUSERACE-KS04-28",
+      "summary": "Complete-set (YES) KXHOUSERACE-KS04-28: sum=0.977 < $1",
+      "edge_c": 1.5,
+      "legs": [
+        {
+          "action": "BUY YES",
+          "ticker": "KXHOUSERACE-KS04-28-D",
+          "price_c": 5,
+          "url": "https://kalshi.com/markets/kxhouserace"
+        },
+        {
+          "action": "BUY YES",
+          "ticker": "KXHOUSERACE-KS04-28-R",
+          "price_c": 92,
+          "url": "https://kalshi.com/markets/kxhouserace"
+        }
+      ],
+      "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
+    },
+    {
+      "scanner": "complete-set",
+      "kind": "LOCK",
       "key": "cs-yes:KXPRESSTATE-AR-28",
       "summary": "Complete-set (YES) KXPRESSTATE-AR-28: sum=0.975 < $1",
       "edge_c": 1.4,
@@ -48,28 +70,6 @@
           "ticker": "KXPRESSTATE-AR-28-R",
           "price_c": 90,
           "url": "https://kalshi.com/markets/kxpresstate"
-        }
-      ],
-      "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
-    },
-    {
-      "scanner": "complete-set",
-      "kind": "LOCK",
-      "key": "cs-yes:KXHOUSERACE-KS04-28",
-      "summary": "Complete-set (YES) KXHOUSERACE-KS04-28: sum=0.979 < $1",
-      "edge_c": 1.3,
-      "legs": [
-        {
-          "action": "BUY YES",
-          "ticker": "KXHOUSERACE-KS04-28-D",
-          "price_c": 5,
-          "url": "https://kalshi.com/markets/kxhouserace"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXHOUSERACE-KS04-28-R",
-          "price_c": 93,
-          "url": "https://kalshi.com/markets/kxhouserace"
         }
       ],
       "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
