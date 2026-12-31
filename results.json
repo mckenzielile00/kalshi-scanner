@@ -1,75 +1,25 @@
 {
-  "generated_unix": 1798740917,
-  "count": 4,
+  "generated_unix": 1798760357,
+  "count": 3,
   "findings": [
     {
       "scanner": "complete-set",
       "kind": "LOCK",
-      "key": "cs-yes:KXPRESSTATE-SD-28",
-      "summary": "Complete-set (YES) KXPRESSTATE-SD-28: sum=0.959 < $1",
-      "edge_c": 3.0,
-      "legs": [
-        {
-          "action": "BUY YES",
-          "ticker": "KXPRESSTATE-SD-28-D",
-          "price_c": 7,
-          "url": "https://kalshi.com/markets/kxpresstate"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXPRESSTATE-SD-28-R",
-          "price_c": 89,
-          "url": "https://kalshi.com/markets/kxpresstate"
-        }
-      ],
-      "detail": "Buy YES on all 2 outcomes; net $0.97 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
-    },
-    {
-      "scanner": "complete-set",
-      "kind": "LOCK",
-      "key": "cs-yes:KXLOCALELECTION-27TXGARLANDMAYOR",
-      "summary": "Complete-set (YES) KXLOCALELECTION-27TXGARLANDMAYOR: sum=0.950 < $1",
-      "edge_c": 2.0,
-      "legs": [
-        {
-          "action": "BUY YES",
-          "ticker": "KXLOCALELECTION-27TXGARLANDMAYOR-DHED",
-          "price_c": 70,
-          "url": "https://kalshi.com/markets/kxlocalelection"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXLOCALELECTION-27TXGARLANDMAYOR-DMOR",
-          "price_c": 15,
-          "url": "https://kalshi.com/markets/kxlocalelection"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXLOCALELECTION-27TXGARLANDMAYOR-MLUC",
-          "price_c": 10,
-          "url": "https://kalshi.com/markets/kxlocalelection"
-        }
-      ],
-      "detail": "Buy YES on all 3 outcomes; net $0.98 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
-    },
-    {
-      "scanner": "complete-set",
-      "kind": "LOCK",
-      "key": "cs-yes:SENATEIA-28",
-      "summary": "Complete-set (YES) SENATEIA-28: sum=0.950 < $1",
+      "key": "cs-yes:KXHOUSERACE-KS04-28",
+      "summary": "Complete-set (YES) KXHOUSERACE-KS04-28: sum=0.975 < $1",
       "edge_c": 1.5,
       "legs": [
         {
           "action": "BUY YES",
-          "ticker": "SENATEIA-28-D",
-          "price_c": 43,
-          "url": "https://kalshi.com/markets/senateia"
+          "ticker": "KXHOUSERACE-KS04-28-D",
+          "price_c": 6,
+          "url": "https://kalshi.com/markets/kxhouserace"
         },
         {
           "action": "BUY YES",
-          "ticker": "SENATEIA-28-R",
-          "price_c": 52,
-          "url": "https://kalshi.com/markets/senateia"
+          "ticker": "KXHOUSERACE-KS04-28-R",
+          "price_c": 91,
+          "url": "https://kalshi.com/markets/kxhouserace"
         }
       ],
       "detail": "Buy YES on all 2 outcomes; net $0.98 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
@@ -95,6 +45,34 @@
         }
       ],
       "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
+    },
+    {
+      "scanner": "complete-set",
+      "kind": "LOCK",
+      "key": "cs-yes:KXCOLUMBUSMAYOR-27",
+      "summary": "Complete-set (YES) KXCOLUMBUSMAYOR-27: sum=0.950 < $1",
+      "edge_c": 1.1,
+      "legs": [
+        {
+          "action": "BUY YES",
+          "ticker": "KXCOLUMBUSMAYOR-27-AGIN",
+          "price_c": 56,
+          "url": "https://kalshi.com/markets/kxcolumbusmayor"
+        },
+        {
+          "action": "BUY YES",
+          "ticker": "KXCOLUMBUSMAYOR-27-SHAR",
+          "price_c": 23,
+          "url": "https://kalshi.com/markets/kxcolumbusmayor"
+        },
+        {
+          "action": "BUY YES",
+          "ticker": "KXCOLUMBUSMAYOR-27-MABD",
+          "price_c": 16,
+          "url": "https://kalshi.com/markets/kxcolumbusmayor"
+        }
+      ],
+      "detail": "Buy YES on all 3 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
     }
   ]
 }
