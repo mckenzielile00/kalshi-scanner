@@ -1,5 +1,5 @@
 {
-  "generated_unix": 1798671212,
+  "generated_unix": 1798686692,
   "count": 3,
   "findings": [
     {
@@ -33,28 +33,6 @@
     {
       "scanner": "complete-set",
       "kind": "LOCK",
-      "key": "cs-yes:GOVPARTYVT-28",
-      "summary": "Complete-set (YES) GOVPARTYVT-28: sum=0.950 < $1",
-      "edge_c": 1.8,
-      "legs": [
-        {
-          "action": "BUY YES",
-          "ticker": "GOVPARTYVT-28-D",
-          "price_c": 61,
-          "url": "https://kalshi.com/markets/govpartyvt"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "GOVPARTYVT-28-R",
-          "price_c": 34,
-          "url": "https://kalshi.com/markets/govpartyvt"
-        }
-      ],
-      "detail": "Buy YES on all 2 outcomes; net $0.98 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
-    },
-    {
-      "scanner": "complete-set",
-      "kind": "LOCK",
       "key": "cs-yes:KXPRESSTATE-AR-28",
       "summary": "Complete-set (YES) KXPRESSTATE-AR-28: sum=0.975 < $1",
       "edge_c": 1.4,
@@ -70,6 +48,28 @@
           "ticker": "KXPRESSTATE-AR-28-R",
           "price_c": 90,
           "url": "https://kalshi.com/markets/kxpresstate"
+        }
+      ],
+      "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
+    },
+    {
+      "scanner": "complete-set",
+      "kind": "LOCK",
+      "key": "cs-yes:GOVPARTYUT-28",
+      "summary": "Complete-set (YES) GOVPARTYUT-28: sum=0.970 < $1",
+      "edge_c": 1.2,
+      "legs": [
+        {
+          "action": "BUY YES",
+          "ticker": "GOVPARTYUT-28-D",
+          "price_c": 14,
+          "url": "https://kalshi.com/markets/govpartyut"
+        },
+        {
+          "action": "BUY YES",
+          "ticker": "GOVPARTYUT-28-R",
+          "price_c": 83,
+          "url": "https://kalshi.com/markets/govpartyut"
         }
       ],
       "detail": "Buy YES on all 2 outcomes; net $0.99 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
