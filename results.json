@@ -1,13 +1,13 @@
 {
-  "generated_unix": 1798834320,
+  "generated_unix": 1798852362,
   "count": 3,
   "findings": [
     {
       "scanner": "complete-set",
       "kind": "LOCK",
       "key": "cs-yes:KXPRESSTATE-SD-28",
-      "summary": "Complete-set (YES) KXPRESSTATE-SD-28: sum=0.968 < $1",
-      "edge_c": 2.2,
+      "summary": "Complete-set (YES) KXPRESSTATE-SD-28: sum=0.966 < $1",
+      "edge_c": 2.4,
       "legs": [
         {
           "action": "BUY YES",
@@ -28,8 +28,8 @@
       "scanner": "complete-set",
       "kind": "LOCK",
       "key": "cs-yes:KXHOUSERACE-KS04-28",
-      "summary": "Complete-set (YES) KXHOUSERACE-KS04-28: sum=0.969 < $1",
-      "edge_c": 2.1,
+      "summary": "Complete-set (YES) KXHOUSERACE-KS04-28: sum=0.968 < $1",
+      "edge_c": 2.2,
       "legs": [
         {
           "action": "BUY YES",
