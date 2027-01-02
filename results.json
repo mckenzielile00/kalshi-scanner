@@ -1,35 +1,13 @@
 {
-  "generated_unix": 1798875860,
-  "count": 4,
+  "generated_unix": 1798901417,
+  "count": 3,
   "findings": [
     {
       "scanner": "complete-set",
       "kind": "LOCK",
-      "key": "cs-yes:KXPRESSTATE-SD-28",
-      "summary": "Complete-set (YES) KXPRESSTATE-SD-28: sum=0.966 < $1",
-      "edge_c": 2.4,
-      "legs": [
-        {
-          "action": "BUY YES",
-          "ticker": "KXPRESSTATE-SD-28-D",
-          "price_c": 6,
-          "url": "https://kalshi.com/markets/kxpresstate"
-        },
-        {
-          "action": "BUY YES",
-          "ticker": "KXPRESSTATE-SD-28-R",
-          "price_c": 90,
-          "url": "https://kalshi.com/markets/kxpresstate"
-        }
-      ],
-      "detail": "Buy YES on all 2 outcomes; net $0.98 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
-    },
-    {
-      "scanner": "complete-set",
-      "kind": "LOCK",
       "key": "cs-yes:KXHOUSERACE-KS04-28",
-      "summary": "Complete-set (YES) KXHOUSERACE-KS04-28: sum=0.966 < $1",
-      "edge_c": 2.4,
+      "summary": "Complete-set (YES) KXHOUSERACE-KS04-28: sum=0.965 < $1",
+      "edge_c": 2.5,
       "legs": [
         {
           "action": "BUY YES",
@@ -49,21 +27,21 @@
     {
       "scanner": "complete-set",
       "kind": "LOCK",
-      "key": "cs-yes:KXHOUSERACE-IN04-28",
-      "summary": "Complete-set (YES) KXHOUSERACE-IN04-28: sum=0.974 < $1",
-      "edge_c": 1.6,
+      "key": "cs-yes:KXPRESSTATE-SD-28",
+      "summary": "Complete-set (YES) KXPRESSTATE-SD-28: sum=0.970 < $1",
+      "edge_c": 1.9,
       "legs": [
         {
           "action": "BUY YES",
-          "ticker": "KXHOUSERACE-IN04-28-D",
-          "price_c": 6,
-          "url": "https://kalshi.com/markets/kxhouserace"
+          "ticker": "KXPRESSTATE-SD-28-D",
+          "price_c": 7,
+          "url": "https://kalshi.com/markets/kxpresstate"
         },
         {
           "action": "BUY YES",
-          "ticker": "KXHOUSERACE-IN04-28-R",
-          "price_c": 91,
-          "url": "https://kalshi.com/markets/kxhouserace"
+          "ticker": "KXPRESSTATE-SD-28-R",
+          "price_c": 90,
+          "url": "https://kalshi.com/markets/kxpresstate"
         }
       ],
       "detail": "Buy YES on all 2 outcomes; net $0.98 for $1. VERIFY the event is collectively exhaustive (no missing outcome) + size."
